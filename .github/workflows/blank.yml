@@ -22,8 +22,7 @@ jobs:
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      
-      - name: Build with Gradle
+      - uses: actions/checkout@v3 - name: Build with Gradle
 run: ./gradlew assembleDebug
 
       
